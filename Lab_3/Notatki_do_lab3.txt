@@ -1,0 +1,43 @@
+Podejście oparte o wielomiany
+
+odpowiednia liczba udziałów pozwala odtworzyć sekret
+
+F1
+przekształcanie sekretu w udziały
+udziały trafiają do poszczególnych uczestników
+
+F2
+uczestnicy łączą udziały i otrzymują sekret
+
+1 co jest sekretem
+2 ilu uczestnikom rozdajemy udziały
+3 ile udziałów do odtworzenia sekretu, próg
+
+ALG do tworzenia sekretu
+ALG do odtwarzania sekretu
+
+
+dealer - ustala parametry, tworzy udziały, przekazuje udziały, generuje sekret
+
+
+combiner - zbiera odpowiednia liczbę udziałów i odtwarza sekret
+
+(T,N) - threshold schemes
+N - liczba utworzonych udziałów (liczba uczestników)
+T - próg rekonstrukcji, minimalna liczba potrzebna do odtworzenia sekretu
+
+
+zrozumieć matematyczny pomysł na realizowanie progu rekonstrukcji
+
+wykorzystać w implementacji: interpolacja lagrange'a (Lagrange interpolation Formula)
+
+proste, bo wystarczy
+x=0 i można przeliczyć przecięcie funkcji
+
+Tu bezpieczeństwo jest oparte na samej funkcji wykorzystania wielomianów
+
+nie korzystać z gotowych bibliotek
+sami zaimplementować algorytm Lagrange'a
+
+Sekret ma być tekstem
+Implementacja ma mieć funkcje dodawania nowego uczestnika, generowanie nowego udziału na obecnym wielomianie
