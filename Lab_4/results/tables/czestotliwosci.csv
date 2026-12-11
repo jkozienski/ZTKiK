@@ -1,0 +1,11 @@
+﻿gracz,strategia,nazwa,liczba_wyborow,udzial_rund
+Atakujący,A1,Brute force,1,0.041666666666666664
+Atakujący,A2,ARP spoofing / MITM,13,0.5416666666666666
+Atakujący,A3,Denial of Service (DoS),10,0.4166666666666667
+Atakujący,A4,Wykorzystanie podatności oprogramowania (Exploit),0,0.0
+Atakujący,A5,Ransomware,0,0.0
+Obrońca,D1,Firewall i filtrowanie ruchu,10,0.4166666666666667
+Obrońca,D2,Segmentacja sieci VLAN + ACL,10,0.4166666666666667
+Obrońca,D3,Hardening i aktualizacje systemu,0,0.0
+Obrońca,D4,Suricata w trybie IPS,2,0.08333333333333333
+Obrońca,D5,Uwierzytelnianie wieloskładnikowe (MFA),2,0.08333333333333333

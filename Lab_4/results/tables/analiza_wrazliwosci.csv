@@ -1,0 +1,7 @@
+﻿eksperyment,obrona_poczatkowa,obrona_ostatnia,atak_ostatni,h1_ostatnia_pkt,h2_ostatnia_pkt,liczba_rund,przyczyna,dlugosc_cyklu,cykl,opis,roznica_h1_ostatnia_pkt_wzgledem_E0,roznica_h2_ostatnia_pkt_wzgledem_E0,roznica_liczba_rund_wzgledem_E0
+E0,D1,D2,A3,-56.12253265429697,61.92539422649786,2,CYCLE,2,"(A2, D1) -> (A3, D2)",Scenariusz referencyjny,0.0,0.0,0
+E1,D1,D4,A2,-62.384801479884544,58.492760170151016,3,CYCLE,2,"(A3, D2) -> (A2, D4)","Wartość zasobu × 1,50",-6.262268825587576,-3.432634056346842,1
+E2,D1,D2,A3,-72.79100875970481,61.92539422649786,2,CYCLE,2,"(A2, D1) -> (A3, D2)","Koszty zabezpieczeń × 1,50",-16.66847610540784,0.0,0
+E3,D1,D2,A3,-56.12253265429697,50.515346817270576,2,CYCLE,2,"(A2, D1) -> (A3, D2)","Koszty ataków × 1,50",0.0,-11.410047409227282,0
+E4,D1,D2,A3,-56.12253265429697,104.29813874897407,2,CYCLE,2,"(A2, D1) -> (A3, D2)","Zysk atakującego × 1,50",0.0,42.37274452247621,0
+E5,D1,D2,A3,-8.045870901057548,36.50174751301212,2,CYCLE,2,"(A2, D1) -> (A3, D2)","Prawdopodobieństwa sukcesu × 0,70",48.07666175323942,-25.423646713485738,0
